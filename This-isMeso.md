@@ -4,5 +4,5 @@ Meso created to make databse intranctions easier and faster, you cna use it in y
 # Usage and status
 [Meso early development](https://github.com/AmirMFarhang/Meso), 
 Meso is the default databse module used in the [Cyrex](https://github.com/AmirMFarhang/Cyrex) framework (also programmed by Compo)on top on [Swoole](https://github.com/swoole/swoole-src).
-this is a work in progress project, likewise the wiki will be edited rapidly. so Compo on twitter and [Telegram](https://t.me/CompoSoftware) for news and updates.
+this is a work in progress project, likewise the wiki will be edited rapidly. so follow Compo on twitter and [Telegram](https://t.me/CompoSoftware) for news and updates.
  
