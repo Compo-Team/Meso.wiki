@@ -1,0 +1,2 @@
+Meso provides various database interactions, but the primary reason a developer may require it is because Meso aims to be an adaptable and dynamic plug-in for SQL and NoSQL databases. This feature eliminates the need for a drastic change in code when changing databases, ensuring that the logic remains secure and reliable. 
+However, Meso is still in its nascent stages of development, and this goal will take time to achieve.
